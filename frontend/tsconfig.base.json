@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    /* Core */
+    "target": "ESNext",
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+
+    /* Strictness (can tighten later) */
+    "strict": true,
+    "noImplicitAny": false,
+    "skipLibCheck": true,
+
+    /* Incremental adoption */
+    "allowJs": true,
+    "checkJs": false,
+    "isolatedModules": true,
+    "noEmit": true,
+    "incremental": true,
+
+    /* Vite alignment */
+    "useDefineForClassFields": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Path aliases (must match Vite) */
+    "ignoreDeprecations": "6.0",
+    "baseUrl": "."
+  },
+  "include": ["forage"]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "forage",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/dm-mono": "^5.2.7",
+    "@fontsource/inter": "^5.2.8",
+    "@gfazioli/mantine-text-animate": "^2.4.2",
+    "@mantine/hooks": "^8.3.15",
+    "@mui/x-date-pickers": "^8.27.2",
+    "@tanstack/query-async-storage-persister": "^5.90.24",
+    "@tanstack/react-query-persist-client": "^5.90.24",
+    "@types/youtube-player": "^5.5.11",
+    "dayjs": "^1.11.20",
+    "idb-keyval": "^6.2.2",
+    "player.js": "^0.1.0",
+    "react-markdown": "^10.1.0",
+    "react-player": "^3.4.0",
+    "react-window": "^2.2.7",
+    "remark-gfm": "^4.0.1",
+    "zustand": "^5.0.11"
+  },
+  "devDependencies": {
+    "jiti": "^2.6.1",
+    "vite-imagetools": "^10.0.0",
+    "vite-plugin-svgr": "^4.5.0"
+  }
+}
